@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:7C3AED&height=200&section=header&text=Amin%20Mousavi&fontSize=48&fontColor=ffffff&desc=.NET%20Backend%20Developer%20%E2%86%92%20AI%20Engineering&descSize=18&descAlignY=62" alt="Amin Mousavi, .NET Backend Developer moving into AI Engineering" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:7C3AED&height=200&section=header&text=Amin%20Mousavi&fontSize=48&fontColor=ffffff&desc=.NET%20Backend%20Developement%20%E2%86%92%20AI%20Engineering&descSize=18&descAlignY=62" alt="Amin Mousavi, .NET Backend Developer moving into AI Engineering" />
 </p>
 
 <p align="center">
